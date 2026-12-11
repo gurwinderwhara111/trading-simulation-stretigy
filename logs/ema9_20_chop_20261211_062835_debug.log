@@ -1,0 +1,12 @@
+2026-12-11T06:28:35.616Z | INFO    | goldlab.backtest.runner  | EXECUTION_CONFIG volume_scale_factor=100.00 max_participation=0.100 market_fill_at_open=True
+2026-12-11T06:28:35.618Z | DEBUG   | goldlab.backtest.runner  | STRATEGY_CONFIG keys=['strategy_type', 'symbol', 'timeframe', 'risk_per_trade_pct', 'name', 'ema9_len', 'ema20_len', 'chop_len', 'chop_exhausted', 'chop_green_max', 'chop_chop_min', 'chop_green_min', 'chop_prev_high_min', 'chop_sharply_down_threshold', 'sl_buffer_ema20', 'risk_reward', 'fixed_lot', 'max_pullback_candles', 'min_body_ratio_pullback', 'min_body_ratio_breakout', 'stretch_threshold', 'clean_space_min', 'daily_loss_limit', 'max_sl_distance', 'debug'] fixed_lot_size=None
+2026-12-11T06:28:35.618Z | INFO    | goldlab.backtest.runner  | STRATEGY_STARTED key=ema9_20_chop name=EMA9_20_CHOP_Scalp_Gold_M5 symbol=XAUUSD timeframe=M5
+2026-12-11T06:28:35.618Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=MARKET_DATA source=EMA9_20_CHOP_Scalp_Gold_M5 handlers=0 ts=2026-12-11 06:28:35.618806
+2026-12-11T06:28:35.619Z | INFO    | goldlab.backtest.runner  | Starting backtest: 3 candles, speed=max
+2026-12-11T06:28:35.619Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:00:00+00:00 bid=3869.055/3896.584/3869.055/3894.745 ask=3884.015/3901.427/3881.005/3896.035 mid=3895.390 spread=1.290 volume_raw=0.316500 equity=1000.00
+2026-12-11T06:28:35.619Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:00:00+00:00
+2026-12-11T06:28:35.620Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:05:00+00:00 bid=3894.695/3900.735/3890.975/3894.625 ask=3895.885/3902.085/3891.735/3895.425 mid=3895.025 spread=0.800 volume_raw=0.187500 equity=1000.00
+2026-12-11T06:28:35.620Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:05:00+00:00
+2026-12-11T06:28:35.620Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:10:00+00:00 bid=3894.628/3896.404/3892.604/3894.484 ask=3895.625/3897.045/3893.366/3895.095 mid=3894.789 spread=0.611 volume_raw=0.081400 equity=1000.00
+2026-12-11T06:28:35.620Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:10:00+00:00
+2026-12-11T06:28:35.620Z | INFO    | goldlab.backtest.runner  | Backtest complete: 0 trades | candles=3/3 | signals=0 | orders submitted=0 filled=0 rejected=0 | balance=$1000.00 equity=$1000.00

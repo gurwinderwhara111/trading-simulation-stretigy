@@ -1,0 +1,14 @@
+2026-12-10T11:05:04.175Z | INFO    | goldlab.backtest.runner  | EXECUTION_CONFIG volume_scale_factor=100.00 max_participation=0.100 market_fill_at_open=True
+2026-12-10T11:05:04.176Z | INFO    | goldlab.backtest.runner  | STRATEGY_STARTED key=ema_chop name=EMAChop_Gold_M5 symbol=XAUUSD timeframe=M5
+2026-12-10T11:05:04.177Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=MARKET_DATA source=EMAChop_Gold_M5 handlers=0 ts=2026-12-10 11:05:04.177147
+2026-12-10T11:05:04.177Z | INFO    | goldlab.backtest.runner  | Starting backtest: 3 candles, speed=max
+2026-12-10T11:05:04.177Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:00:00+00:00 bid=3869.055/3896.584/3869.055/3894.745 ask=3884.015/3901.427/3881.005/3896.035 mid=3895.390 spread=1.290 volume_raw=0.316500 equity=5000.00
+2026-12-10T11:05:04.178Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:00:00+00:00
+2026-12-10T11:05:04.178Z | DEBUG   | goldlab.strategies.EMAChopStrategy | EMAChop_Gold_M5 | WARMUP 1/60 close=3895.390 ema9=3895.390
+2026-12-10T11:05:04.178Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:05:00+00:00 bid=3894.695/3900.735/3890.975/3894.625 ask=3895.885/3902.085/3891.735/3895.425 mid=3895.025 spread=0.800 volume_raw=0.187500 equity=5000.00
+2026-12-10T11:05:04.178Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:05:00+00:00
+2026-12-10T11:05:04.179Z | DEBUG   | goldlab.strategies.EMAChopStrategy | EMAChop_Gold_M5 | WARMUP 2/60 close=3895.025 ema9=3895.317
+2026-12-10T11:05:04.179Z | DEBUG   | goldlab.backtest.runner  | CANDLE ts=2026-11-01 23:10:00+00:00 bid=3894.628/3896.404/3892.604/3894.484 ask=3895.625/3897.045/3893.366/3895.095 mid=3894.789 spread=0.611 volume_raw=0.081400 equity=5000.00
+2026-12-10T11:05:04.179Z | DEBUG   | goldlab.core.event_engine | EVENT_DISPATCH type=CANDLE_CLOSED source=MarketDataEngine handlers=1 ts=2026-11-01 23:10:00+00:00
+2026-12-10T11:05:04.179Z | DEBUG   | goldlab.strategies.EMAChopStrategy | EMAChop_Gold_M5 | WARMUP 3/60 close=3894.789 ema9=3895.211
+2026-12-10T11:05:04.179Z | INFO    | goldlab.backtest.runner  | Backtest complete: 0 trades | candles=3/3 | signals=0 | orders submitted=0 filled=0 rejected=0 | balance=$5000.00 equity=$5000.00

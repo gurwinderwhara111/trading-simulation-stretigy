@@ -1,0 +1,31 @@
+data:
+  bid_file: "data/spread20/xauusd-m5-bid.csv"
+  ask_file: "data/spread20/xauusd-m5-ask.csv"
+  timezone: "UTC"
+simulation:
+  initial_balance: 1000
+  currency: "USD"
+  symbol: "XAUUSD"
+  contract_size: 100  # 1 lot = 100 oz
+  tick_size: 0.01
+  tick_value: 1.0  # $1 per tick per lot
+  commission_per_lot: 7.0
+  # Provider volume is normalized (roughly 0.02-1.0), not executable lots.
+  # This factor converts it to an estimated tradable-volume range.
+  volume_scale_factor: 100.0
+replay:
+  default_speed: "max"
+
+risk:
+  risk_per_trade_pct: 0.5
+  daily_loss_limit_pct: 2.0
+  max_positions: 3
+  max_open_risk_pct: 5.0
+  max_consecutive_losses: 5
+  max_drawdown_pct: 20.0
+  max_lot_size: 10.0
+  min_lot_size: 0.01
+  lot_step: 0.01
+  trading_sessions: ["London", "NewYork", "Overlap"]
+  news_filter_enabled: false
+  news_impact_threshold: "high"

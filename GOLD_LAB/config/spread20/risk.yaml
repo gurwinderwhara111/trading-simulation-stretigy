@@ -1,0 +1,15 @@
+risk_per_trade_pct: 0.5
+daily_loss_limit_pct: 5.0
+max_positions: 3
+max_open_risk_pct: 5.0
+max_consecutive_losses: 8
+max_drawdown_pct: 20.0
+max_lot_size: 10.0
+min_lot_size: 0.01
+lot_step: 0.01
+trading_sessions: ["London", "NewYork", "Overlap"]
+news_filter_enabled: false
+news_impact_threshold: "high"
+sizer_type: "fixed_lot"
+sizer_params:
+  fixed_lots: 0.03
