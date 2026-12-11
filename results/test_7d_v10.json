@@ -1,0 +1,8317 @@
+{
+  "symbol": "XAUUSD",
+  "timeframe": "M5",
+  "start_date": "2026-11-02T00:00:00+00:00",
+  "end_date": "2026-11-10T00:00:00+00:00",
+  "initial_balance": 1000,
+  "final_balance": 992.7803020377545,
+  "total_return_pct": -0.7219697962245505,
+  "total_trades": 49,
+  "winning_trades": 14,
+  "losing_trades": 35,
+  "win_rate": 28.57142857142857,
+  "gross_profit": 180.03856855091004,
+  "gross_loss": 187.25826651315376,
+  "profit_factor": 0.9614452376566427,
+  "avg_win": 12.859897753636432,
+  "avg_loss": 5.3502361860901075,
+  "avg_win_pips": 1299.989775363643,
+  "avg_loss_pips": -521.0236186090112,
+  "max_consecutive_wins": 3,
+  "max_consecutive_losses": 8,
+  "max_drawdown_pct": 5.212854272103981,
+  "max_drawdown_usd": 52.128542721039814,
+  "sharpe_ratio": -0.23067746429264852,
+  "sortino_ratio": -0.8377473735978457,
+  "calmar_ratio": -0.138497981823143,
+  "trades": [
+    {
+      "trade_id": "ac78c1d2",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-02T10:30:00+00:00",
+      "exit_time": "2026-11-02T10:35:00+00:00",
+      "entry_price": 3894.864839496592,
+      "exit_price": 3899.894669090125,
+      "size": 0.01,
+      "stop_loss": 3899.8845,
+      "take_profit": 3879.8845,
+      "gross_pnl": -5.029829593532668,
+      "commission": 0.14,
+      "net_pnl": -5.1698295935326675,
+      "pnl_pips": -502.9829593532668,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 6.380160503407752,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3897.326664789784,
+        "ema20": 3898.5287002255936,
+        "chop": 58.70587218253012,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "6f43afcc",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=3897.33 EMA20=3898.53 CHOP=58.71",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "245c46f8",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-02T12:15:00+00:00",
+      "exit_time": "2026-11-02T12:30:00+00:00",
+      "entry_price": 3905.244165213994,
+      "exit_price": 3899.999331570795,
+      "size": 0.01,
+      "stop_loss": 3900.0095,
+      "take_profit": 3915.0095,
+      "gross_pnl": -5.244833643198945,
+      "commission": 0.14,
+      "net_pnl": -5.384833643198944,
+      "pnl_pips": -524.4833643198945,
+      "duration_minutes": 15,
+      "exit_reason": "SL",
+      "mae": 6.449165213994093,
+      "mfe": 0.9908347860059621,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 3903.024042197833,
+        "ema20": 3902.14611309936,
+        "chop": 61.08742246040899,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "f0c280d7",
+        "reason": "BUY_HF_PULLBACK: EMA9=3903.02 EMA20=3902.15 CHOP=61.09",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "5e22b31e",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-02T13:30:00+00:00",
+      "exit_time": "2026-11-02T13:35:00+00:00",
+      "entry_price": 3909.5851663024246,
+      "exit_price": 3919.4390000000003,
+      "size": 0.01,
+      "stop_loss": 3904.4390000000003,
+      "take_profit": 3919.4390000000003,
+      "gross_pnl": 9.853833697575737,
+      "commission": 0.14,
+      "net_pnl": 9.713833697575737,
+      "pnl_pips": 985.3833697575737,
+      "duration_minutes": 5,
+      "exit_reason": "TP",
+      "mae": 0.0,
+      "mfe": 26.24983369757547,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3902.967167960996,
+        "ema20": 3902.5061621450045,
+        "chop": 57.83782186074988,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "38192468",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3902.97 EMA20=3902.51 CHOP=57.84",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "113c7fa8",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-02T13:40:00+00:00",
+      "exit_time": "2026-11-02T13:45:00+00:00",
+      "entry_price": 3931.475154702174,
+      "exit_price": 3945.7704999999996,
+      "size": 0.01,
+      "stop_loss": 3925.7704999999996,
+      "take_profit": 3945.7704999999996,
+      "gross_pnl": 14.295345297825406,
+      "commission": 0.14,
+      "net_pnl": 14.155345297825406,
+      "pnl_pips": 1429.5345297825406,
+      "duration_minutes": 5,
+      "exit_reason": "TP",
+      "mae": 0.0,
+      "mfe": 18.88984529782556,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3910.1818874950377,
+        "ema20": 3906.128515950899,
+        "chop": 29.264110987764393,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "2965e5d6",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3910.18 EMA20=3906.13 CHOP=29.26",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "be20dc42",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-02T14:35:00+00:00",
+      "exit_time": "2026-11-02T15:30:00+00:00",
+      "entry_price": 3957.272148264598,
+      "exit_price": 3952.1033516913762,
+      "size": 0.01,
+      "stop_loss": 3952.1135,
+      "take_profit": 3972.1135,
+      "gross_pnl": -5.168796573221698,
+      "commission": 0.14,
+      "net_pnl": -5.308796573221698,
+      "pnl_pips": -516.8796573221698,
+      "duration_minutes": 55,
+      "exit_reason": "SL",
+      "mae": 6.667148264597928,
+      "mfe": 8.771851735401924,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3942.849148661013,
+        "ema20": 3931.943462412643,
+        "chop": 37.382108670860966,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "e00b90b0",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3942.85 EMA20=3931.94 CHOP=37.38",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "c839d069",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-02T15:45:00+00:00",
+      "exit_time": "2026-11-02T17:45:00+00:00",
+      "entry_price": 3960.2551411753348,
+      "exit_price": 3955.0148601022497,
+      "size": 0.01,
+      "stop_loss": 3955.0249999999996,
+      "take_profit": 3975.0249999999996,
+      "gross_pnl": -5.240281073085043,
+      "commission": 0.14,
+      "net_pnl": -5.380281073085043,
+      "pnl_pips": -524.0281073085043,
+      "duration_minutes": 120,
+      "exit_reason": "SL",
+      "mae": 6.920141175334721,
+      "mfe": 9.809858824665298,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 3956.071684946448,
+        "ema20": 3951.0917356872433,
+        "chop": 66.14743236590604,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "66c19551",
+        "reason": "BUY_HF_PULLBACK: EMA9=3956.07 EMA20=3951.09 CHOP=66.15",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "7a7a2664",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-02T20:15:00+00:00",
+      "exit_time": "2026-11-02T20:50:00+00:00",
+      "entry_price": 3941.425852272616,
+      "exit_price": 3946.6656141632416,
+      "size": 0.01,
+      "stop_loss": 3946.6555,
+      "take_profit": 3926.6555,
+      "gross_pnl": -5.239761890625687,
+      "commission": 0.14,
+      "net_pnl": -5.379761890625686,
+      "pnl_pips": -523.9761890625687,
+      "duration_minutes": 35,
+      "exit_reason": "SL",
+      "mae": 6.399147727383933,
+      "mfe": 3.6938522726159135,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 3945.110241592706,
+        "ema20": 3948.687226424431,
+        "chop": 49.86943575320617,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "c7435576",
+        "reason": "SELL_HF_PULLBACK: EMA9=3945.11 EMA20=3948.69 CHOP=49.87",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "ade4766f",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-03T10:25:00+00:00",
+      "exit_time": "2026-11-03T11:05:00+00:00",
+      "entry_price": 3903.5518239671233,
+      "exit_price": 3908.8486429928485,
+      "size": 0.01,
+      "stop_loss": 3908.8385,
+      "take_profit": 3893.8385,
+      "gross_pnl": -5.296819025725199,
+      "commission": 0.14,
+      "net_pnl": -5.436819025725199,
+      "pnl_pips": -529.6819025725199,
+      "duration_minutes": 40,
+      "exit_reason": "SL",
+      "mae": 5.923176032876654,
+      "mfe": 2.2788239671231167,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3906.3453020758216,
+        "ema20": 3906.3040362539787,
+        "chop": 48.39895390945331,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "f164a10d",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=3906.35 EMA20=3906.30 CHOP=48.40",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "a598c3a6",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-03T12:05:00+00:00",
+      "exit_time": "2026-11-03T12:15:00+00:00",
+      "entry_price": 3902.06485388181,
+      "exit_price": 3907.3436477894033,
+      "size": 0.01,
+      "stop_loss": 3907.3334999999997,
+      "take_profit": 3892.3334999999997,
+      "gross_pnl": -5.278793907593354,
+      "commission": 0.14,
+      "net_pnl": -5.418793907593353,
+      "pnl_pips": -527.8793907593354,
+      "duration_minutes": 10,
+      "exit_reason": "SL",
+      "mae": 9.47014611818986,
+      "mfe": 1.2098538818099769,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3905.284772941214,
+        "ema20": 3905.475444904343,
+        "chop": 62.56106580812245,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "f95a86de",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=3905.28 EMA20=3905.48 CHOP=62.56",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "9ee9ef3c",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-03T13:00:00+00:00",
+      "exit_time": "2026-11-03T13:25:00+00:00",
+      "entry_price": 3932.985122642257,
+      "exit_price": 3947.7345,
+      "size": 0.01,
+      "stop_loss": 3927.7345,
+      "take_profit": 3947.7345,
+      "gross_pnl": 14.749377357743015,
+      "commission": 0.14,
+      "net_pnl": 14.609377357743014,
+      "pnl_pips": 1474.9377357743015,
+      "duration_minutes": 25,
+      "exit_reason": "TP",
+      "mae": 3.2301226422569016,
+      "mfe": 23.38987735774299,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3920.0910844133577,
+        "ema20": 3914.198209286794,
+        "chop": 26.785941658701116,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "c7b30b21",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3920.09 EMA20=3914.20 CHOP=26.79",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "65c13f65",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-03T13:30:00+00:00",
+      "exit_time": "2026-11-03T13:45:00+00:00",
+      "entry_price": 3954.3251432876295,
+      "exit_price": 3969.075,
+      "size": 0.01,
+      "stop_loss": 3949.075,
+      "take_profit": 3969.075,
+      "gross_pnl": 14.749856712370274,
+      "commission": 0.14,
+      "net_pnl": 14.609856712370274,
+      "pnl_pips": 1474.9856712370274,
+      "duration_minutes": 15,
+      "exit_reason": "TP",
+      "mae": 3.8901432876295985,
+      "mfe": 16.55885671237047,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3934.412583344456,
+        "ema20": 3925.1415600941846,
+        "chop": 25.424609191274023,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "161a070f",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3934.41 EMA20=3925.14 CHOP=25.42",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "dc28421e",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-03T18:00:00+00:00",
+      "exit_time": "2026-11-03T18:40:00+00:00",
+      "entry_price": 3933.075151794372,
+      "exit_price": 3927.7823413101714,
+      "size": 0.01,
+      "stop_loss": 3927.7925,
+      "take_profit": 3942.7925,
+      "gross_pnl": -5.292810484200345,
+      "commission": 0.14,
+      "net_pnl": -5.432810484200345,
+      "pnl_pips": -529.2810484200345,
+      "duration_minutes": 40,
+      "exit_reason": "SL",
+      "mae": 6.003151794371661,
+      "mfe": 1.9888482056280736,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 3930.566386013523,
+        "ema20": 3931.016119836266,
+        "chop": 56.419847187315526,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "61922a15",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=3930.57 EMA20=3931.02 CHOP=56.42",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "a153a934",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-03T18:55:00+00:00",
+      "exit_time": "2026-11-03T23:00:00+00:00",
+      "entry_price": 3927.303852078665,
+      "exit_price": 3932.4702204176165,
+      "size": 0.01,
+      "stop_loss": 3932.46,
+      "take_profit": 3917.46,
+      "gross_pnl": -5.166368338951543,
+      "commission": 0.14,
+      "net_pnl": -5.306368338951542,
+      "pnl_pips": -516.6368338951543,
+      "duration_minutes": 245,
+      "exit_reason": "SL",
+      "mae": 7.181147921335196,
+      "mfe": 9.508852078664859,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 3929.7194284423604,
+        "ema20": 3930.5679068725576,
+        "chop": 56.25037606460747,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "6c93cbfd",
+        "reason": "SELL_HF_PULLBACK: EMA9=3929.72 EMA20=3930.57 CHOP=56.25",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "fdabe904",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T10:15:00+00:00",
+      "exit_time": "2026-11-04T10:40:00+00:00",
+      "entry_price": 4045.8261677705427,
+      "exit_price": 4040.6253483504206,
+      "size": 0.01,
+      "stop_loss": 4040.6355000000003,
+      "take_profit": 4060.6355000000003,
+      "gross_pnl": -5.200819420122116,
+      "commission": 0.14,
+      "net_pnl": -5.3408194201221155,
+      "pnl_pips": -520.0819420122116,
+      "duration_minutes": 25,
+      "exit_reason": "SL",
+      "mae": 6.131167770542561,
+      "mfe": 2.02783222945709,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4043.558933405991,
+        "ema20": 4040.4227071436903,
+        "chop": 56.631570986755136,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "59358d7b",
+        "reason": "BUY_HF_PULLBACK: EMA9=4043.56 EMA20=4040.42 CHOP=56.63",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "f3082bb8",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T11:00:00+00:00",
+      "exit_time": "2026-11-04T11:05:00+00:00",
+      "entry_price": 4046.735174841082,
+      "exit_price": 4041.4898371222544,
+      "size": 0.01,
+      "stop_loss": 4041.5,
+      "take_profit": 4061.5,
+      "gross_pnl": -5.245337718827614,
+      "commission": 0.14,
+      "net_pnl": -5.385337718827613,
+      "pnl_pips": -524.5337718827614,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 7.3001748410820255,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4043.5209257875363,
+        "ema20": 4042.2912918350803,
+        "chop": 62.759094423077634,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "31a75caa",
+        "reason": "BUY_HF_PULLBACK: EMA9=4043.52 EMA20=4042.29 CHOP=62.76",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "da97337c",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T12:30:00+00:00",
+      "exit_time": "2026-11-04T12:35:00+00:00",
+      "entry_price": 4047.015116425035,
+      "exit_price": 4041.6893587997383,
+      "size": 0.01,
+      "stop_loss": 4041.6994999999997,
+      "take_profit": 4056.6994999999997,
+      "gross_pnl": -5.325757625296774,
+      "commission": 0.14,
+      "net_pnl": -5.4657576252967734,
+      "pnl_pips": -532.5757625296774,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 8.801116425035161,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4041.125821243885,
+        "ema20": 4041.1766760872583,
+        "chop": 45.92773291202926,
+        "chop_regime": "CHOP_GREEN_LIGHT",
+        "signal_id": "1db35583",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4041.13 EMA20=4041.18 CHOP=45.93",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "99e94141",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T13:00:00+00:00",
+      "exit_time": "2026-11-04T13:05:00+00:00",
+      "entry_price": 4043.905150487979,
+      "exit_price": 4038.554862307007,
+      "size": 0.01,
+      "stop_loss": 4038.565,
+      "take_profit": 4053.565,
+      "gross_pnl": -5.350288180971802,
+      "commission": 0.14,
+      "net_pnl": -5.490288180971802,
+      "pnl_pips": -535.0288180971802,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 7.001150487978975,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4041.546519092158,
+        "ema20": 4041.36888795298,
+        "chop": 47.807266194137654,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "e9459b24",
+        "reason": "BUY_HF_PULLBACK: EMA9=4041.55 EMA20=4041.37 CHOP=47.81",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "46c1290a",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T13:45:00+00:00",
+      "exit_time": "2026-11-04T13:50:00+00:00",
+      "entry_price": 4046.446141344893,
+      "exit_price": 4041.144845836458,
+      "size": 0.01,
+      "stop_loss": 4041.1549999999997,
+      "take_profit": 4056.1549999999997,
+      "gross_pnl": -5.301295508435032,
+      "commission": 0.14,
+      "net_pnl": -5.441295508435032,
+      "pnl_pips": -530.1295508435032,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 5.7211413448931125,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4041.3358417366508,
+        "ema20": 4040.9996571367274,
+        "chop": 61.97636028924978,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "a8d7e903",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4041.34 EMA20=4041.00 CHOP=61.98",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "d1e23b91",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T14:00:00+00:00",
+      "exit_time": "2026-11-04T14:05:00+00:00",
+      "entry_price": 4046.8751510327193,
+      "exit_price": 4041.5543398495874,
+      "size": 0.01,
+      "stop_loss": 4041.5645,
+      "take_profit": 4061.5645,
+      "gross_pnl": -5.320811183131809,
+      "commission": 0.14,
+      "net_pnl": -5.460811183131809,
+      "pnl_pips": -532.0811183131809,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 5.771151032719445,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4042.8755549691655,
+        "ema20": 4041.8619532772714,
+        "chop": 60.20043512579386,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "7bdf4d61",
+        "reason": "BUY_HF_PULLBACK: EMA9=4042.88 EMA20=4041.86 CHOP=60.20",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "4ed83403",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T15:45:00+00:00",
+      "exit_time": "2026-11-04T16:35:00+00:00",
+      "entry_price": 4040.1251540039602,
+      "exit_price": 4055.12,
+      "size": 0.01,
+      "stop_loss": 4035.12,
+      "take_profit": 4055.12,
+      "gross_pnl": 14.994845996039658,
+      "commission": 0.14,
+      "net_pnl": 14.854845996039657,
+      "pnl_pips": 1499.4845996039658,
+      "duration_minutes": 50,
+      "exit_reason": "TP",
+      "mae": 1.2911540039604006,
+      "mfe": 17.348845996039927,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4036.784553361096,
+        "ema20": 4037.973205972752,
+        "chop": 48.207161232175935,
+        "chop_regime": "CHOP_GREEN_LIGHT",
+        "signal_id": "f01cb31b",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4036.78 EMA20=4037.97 CHOP=48.21",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "d759bbc2",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-04T16:45:00+00:00",
+      "exit_time": "2026-11-05T00:20:00+00:00",
+      "entry_price": 4059.685125650634,
+      "exit_price": 4074.375,
+      "size": 0.01,
+      "stop_loss": 4054.375,
+      "take_profit": 4074.375,
+      "gross_pnl": 14.689874349366164,
+      "commission": 0.14,
+      "net_pnl": 14.549874349366164,
+      "pnl_pips": 1468.9874349366164,
+      "duration_minutes": 455,
+      "exit_reason": "TP",
+      "mae": 4.620125650633781,
+      "mfe": 20.179874349365946,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4049.121769119907,
+        "ema20": 4045.2037299782655,
+        "chop": 34.980227019749314,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "67926698",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4049.12 EMA20=4045.20 CHOP=34.98",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "e13aac08",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-05T10:45:00+00:00",
+      "exit_time": "2026-11-05T11:30:00+00:00",
+      "entry_price": 4128.495147181705,
+      "exit_price": 4133.686841354806,
+      "size": 0.01,
+      "stop_loss": 4123.2,
+      "take_profit": 4138.2,
+      "gross_pnl": 5.191694173101496,
+      "commission": 0.14,
+      "net_pnl": 5.051694173101496,
+      "pnl_pips": 519.1694173101496,
+      "duration_minutes": 45,
+      "exit_reason": "TP_HIT",
+      "mae": 2.0701471817046695,
+      "mfe": 9.570852818294952,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4125.737132563968,
+        "ema20": 4125.84082872841,
+        "chop": 70.54136881165387,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "ff92084e",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4125.74 EMA20=4125.84 CHOP=70.54",
+        "signal_type": "BUY",
+        "exit_reason": "TP_HIT"
+      }
+    },
+    {
+      "trade_id": "c9a7dfee",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T13:10:00+00:00",
+      "exit_time": "2026-11-05T13:40:00+00:00",
+      "entry_price": 4116.93486671927,
+      "exit_price": 4122.225134904828,
+      "size": 0.01,
+      "stop_loss": 4122.215,
+      "take_profit": 4102.215,
+      "gross_pnl": -5.290268185558489,
+      "commission": 0.14,
+      "net_pnl": -5.4302681855584884,
+      "pnl_pips": -529.0268185558489,
+      "duration_minutes": 30,
+      "exit_reason": "SL",
+      "mae": 6.5001332807305525,
+      "mfe": 5.248866719270154,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4120.933088597364,
+        "ema20": 4124.169138484193,
+        "chop": 47.618201628277205,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "7326f2f0",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4120.93 EMA20=4124.17 CHOP=47.62",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "54e27895",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T14:40:00+00:00",
+      "exit_time": "2026-11-05T14:45:00+00:00",
+      "entry_price": 4116.994860348538,
+      "exit_price": 4096.773,
+      "size": 0.01,
+      "stop_loss": 4122.191,
+      "take_profit": 4107.191,
+      "gross_pnl": 20.22186034853803,
+      "commission": 0.14,
+      "net_pnl": 20.08186034853803,
+      "pnl_pips": 2022.186034853803,
+      "duration_minutes": 5,
+      "exit_reason": "TP",
+      "mae": 0.0,
+      "mfe": 24.25186034853823,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4123.74206774342,
+        "ema20": 4123.4136651789295,
+        "chop": 50.19717959293337,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "a7afa6d4",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4123.74 EMA20=4123.41 CHOP=50.20",
+        "signal_type": "SELL",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "c7f424af",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T15:15:00+00:00",
+      "exit_time": "2026-11-05T15:20:00+00:00",
+      "entry_price": 4110.354870514616,
+      "exit_price": 4105.765118569925,
+      "size": 0.01,
+      "stop_loss": 4115.725,
+      "take_profit": 4095.7250000000004,
+      "gross_pnl": 4.589751944690761,
+      "commission": 0.14,
+      "net_pnl": 4.449751944690761,
+      "pnl_pips": 458.9751944690761,
+      "duration_minutes": 5,
+      "exit_reason": "SL_HIT",
+      "mae": 1.0911294853840445,
+      "mfe": 5.569870514616014,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4113.0944774004265,
+        "ema20": 4116.204039492619,
+        "chop": 46.633725506855036,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "fd896e84",
+        "reason": "SELL_HF_PULLBACK: EMA9=4113.09 EMA20=4116.20 CHOP=46.63",
+        "signal_type": "SELL",
+        "exit_reason": "SL_HIT"
+      }
+    },
+    {
+      "trade_id": "e7000d60",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T15:30:00+00:00",
+      "exit_time": "2026-11-05T15:35:00+00:00",
+      "entry_price": 4101.836874126694,
+      "exit_price": 4107.655133963246,
+      "size": 0.01,
+      "stop_loss": 4107.135,
+      "take_profit": 4087.135,
+      "gross_pnl": -5.818259836551988,
+      "commission": 0.14,
+      "net_pnl": -5.958259836551988,
+      "pnl_pips": -581.8259836551988,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 6.3781258733060895,
+      "mfe": 0.9538741266942452,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4108.776620429019,
+        "ema20": 4113.140866956039,
+        "chop": 51.0490591286078,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "6311f900",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4108.78 EMA20=4113.14 CHOP=51.05",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "f59b2131",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T15:40:00+00:00",
+      "exit_time": "2026-11-05T15:50:00+00:00",
+      "entry_price": 4105.484841493399,
+      "exit_price": 4090.6900000000005,
+      "size": 0.01,
+      "stop_loss": 4110.6900000000005,
+      "take_profit": 4090.6900000000005,
+      "gross_pnl": 14.794841493398053,
+      "commission": 0.14,
+      "net_pnl": 14.654841493398052,
+      "pnl_pips": 1479.4841493398053,
+      "duration_minutes": 10,
+      "exit_reason": "TP",
+      "mae": 3.590158506601256,
+      "mfe": 25.521841493398366,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4107.941437074573,
+        "ema20": 4111.937875217982,
+        "chop": 52.1356712469806,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "9c782dd2",
+        "reason": "SELL_HF_PULLBACK: EMA9=4107.94 EMA20=4111.94 CHOP=52.14",
+        "signal_type": "SELL",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "08c61dd3",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T15:55:00+00:00",
+      "exit_time": "2026-11-05T16:00:00+00:00",
+      "entry_price": 4081.229940465402,
+      "exit_price": 4086.6216410545194,
+      "size": 0.01,
+      "stop_loss": 4086.6115,
+      "take_profit": 4066.6115,
+      "gross_pnl": -5.39170058911759,
+      "commission": 0.14,
+      "net_pnl": -5.53170058911759,
+      "pnl_pips": -539.170058911759,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 11.525059534598313,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4101.721627782182,
+        "ema20": 4107.845622192002,
+        "chop": 51.46539013759818,
+        "chop_regime": "CHOP_GREEN_LIGHT",
+        "signal_id": "f75dfd8b",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4101.72 EMA20=4107.85 CHOP=51.47",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "6c052466",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T17:30:00+00:00",
+      "exit_time": "2026-11-05T18:00:00+00:00",
+      "entry_price": 4111.474854840857,
+      "exit_price": 4096.75,
+      "size": 0.01,
+      "stop_loss": 4116.75,
+      "take_profit": 4096.75,
+      "gross_pnl": 14.724854840857008,
+      "commission": 0.14,
+      "net_pnl": 14.584854840857007,
+      "pnl_pips": 1472.4854840857006,
+      "duration_minutes": 30,
+      "exit_reason": "TP",
+      "mae": 1.0101451591426667,
+      "mfe": 15.689854840857151,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4116.716857057101,
+        "ema20": 4114.217584970906,
+        "chop": 52.66768511022148,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "cbd3d10f",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4116.72 EMA20=4114.22 CHOP=52.67",
+        "signal_type": "SELL",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "e649f227",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T18:05:00+00:00",
+      "exit_time": "2026-11-05T18:10:00+00:00",
+      "entry_price": 4097.784866323198,
+      "exit_price": 4103.0541262225015,
+      "size": 0.01,
+      "stop_loss": 4103.044,
+      "take_profit": 4083.044,
+      "gross_pnl": -5.269259899303506,
+      "commission": 0.14,
+      "net_pnl": -5.409259899303506,
+      "pnl_pips": -526.9259899303506,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 7.320133676801562,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4106.532321920302,
+        "ema20": 4109.339793516403,
+        "chop": 33.880991585325766,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "3f89cb73",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4106.53 EMA20=4109.34 CHOP=33.88",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "6d255dab",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T19:05:00+00:00",
+      "exit_time": "2026-11-05T19:10:00+00:00",
+      "entry_price": 4099.894848886242,
+      "exit_price": 4105.1001502718755,
+      "size": 0.01,
+      "stop_loss": 4105.09,
+      "take_profit": 4085.09,
+      "gross_pnl": -5.205301385633902,
+      "commission": 0.14,
+      "net_pnl": -5.345301385633902,
+      "pnl_pips": -520.5301385633902,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 7.490151113758657,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4102.784341678198,
+        "ema20": 4104.510553948469,
+        "chop": 66.69867771212326,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "c6b28b5d",
+        "reason": "SELL_HF_PULLBACK: EMA9=4102.78 EMA20=4104.51 CHOP=66.70",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "a9546214",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-05T20:35:00+00:00",
+      "exit_time": "2026-11-05T21:00:00+00:00",
+      "entry_price": 4103.074881201749,
+      "exit_price": 4093.3845,
+      "size": 0.01,
+      "stop_loss": 4108.3845,
+      "take_profit": 4093.3845,
+      "gross_pnl": 9.690381201749005,
+      "commission": 0.14,
+      "net_pnl": 9.550381201749005,
+      "pnl_pips": 969.0381201749005,
+      "duration_minutes": 25,
+      "exit_reason": "TP",
+      "mae": 3.1401187982510237,
+      "mfe": 14.609881201748976,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4106.128641582001,
+        "ema20": 4106.214106965154,
+        "chop": 46.99495481361426,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "b8e2f32e",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4106.13 EMA20=4106.21 CHOP=46.99",
+        "signal_type": "SELL",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "d7778914",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-06T11:30:00+00:00",
+      "exit_time": "2026-11-06T11:50:00+00:00",
+      "entry_price": 4071.2451400513296,
+      "exit_price": 4066.0308701820077,
+      "size": 0.01,
+      "stop_loss": 4066.041,
+      "take_profit": 4081.041,
+      "gross_pnl": -5.2142698693219245,
+      "commission": 0.14,
+      "net_pnl": -5.354269869321924,
+      "pnl_pips": -521.4269869321924,
+      "duration_minutes": 20,
+      "exit_reason": "SL",
+      "mae": 6.610140051329381,
+      "mfe": 1.5318599486704443,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4067.797797473247,
+        "ema20": 4068.1221099829027,
+        "chop": 58.913277232680834,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "12944c82",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4067.80 EMA20=4068.12 CHOP=58.91",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "139d70d8",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-06T12:30:00+00:00",
+      "exit_time": "2026-11-06T12:35:00+00:00",
+      "entry_price": 4070.375158434068,
+      "exit_price": 4065.2948472499825,
+      "size": 0.01,
+      "stop_loss": 4065.3050000000003,
+      "take_profit": 4080.3050000000003,
+      "gross_pnl": -5.080311184085531,
+      "commission": 0.14,
+      "net_pnl": -5.2203111840855305,
+      "pnl_pips": -508.0311184085531,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 6.590158434068144,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4067.897174663095,
+        "ema20": 4067.8416133190663,
+        "chop": 54.05128695101786,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "c02a5f84",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4067.90 EMA20=4067.84 CHOP=54.05",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "28adc3dc",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T13:15:00+00:00",
+      "exit_time": "2026-11-06T13:20:00+00:00",
+      "entry_price": 4057.64483369507,
+      "exit_price": 4062.9351437271616,
+      "size": 0.01,
+      "stop_loss": 4062.925,
+      "take_profit": 4042.925,
+      "gross_pnl": -5.290310032091838,
+      "commission": 0.14,
+      "net_pnl": -5.430310032091838,
+      "pnl_pips": -529.0310032091838,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 9.997166304930033,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4061.8731268709807,
+        "ema20": 4064.298037709944,
+        "chop": 53.15882227392352,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "f2d769a9",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4061.87 EMA20=4064.30 CHOP=53.16",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "60a2ad34",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T13:25:00+00:00",
+      "exit_time": "2026-11-06T13:30:00+00:00",
+      "entry_price": 4058.3547141087406,
+      "exit_price": 4043.5699999999997,
+      "size": 0.01,
+      "stop_loss": 4063.5699999999997,
+      "take_profit": 4043.5699999999997,
+      "gross_pnl": 14.784714108740902,
+      "commission": 0.14,
+      "net_pnl": 14.644714108740901,
+      "pnl_pips": 1478.47141087409,
+      "duration_minutes": 5,
+      "exit_reason": "TP",
+      "mae": 4.420285891259482,
+      "mfe": 30.139714108740463,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4060.8560011974278,
+        "ema20": 4063.351568284104,
+        "chop": 52.58473019949618,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "a1a919d7",
+        "reason": "SELL_HF_PULLBACK: EMA9=4060.86 EMA20=4063.35 CHOP=52.58",
+        "signal_type": "SELL",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "6cdc15bd",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T13:35:00+00:00",
+      "exit_time": "2026-11-06T13:40:00+00:00",
+      "entry_price": 4049.234808839369,
+      "exit_price": 4054.947643848529,
+      "size": 0.01,
+      "stop_loss": 4054.9375,
+      "take_profit": 4034.9375,
+      "gross_pnl": -5.7128350091597895,
+      "commission": 0.14,
+      "net_pnl": -5.852835009159789,
+      "pnl_pips": -571.283500915979,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 5.990191160630729,
+      "mfe": 4.959808839369089,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4058.4818207663548,
+        "ema20": 4061.75641757497,
+        "chop": 31.68753736371943,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "8f325e93",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4058.48 EMA20=4061.76 CHOP=31.69",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "2de5c1e3",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T13:45:00+00:00",
+      "exit_time": "2026-11-06T13:50:00+00:00",
+      "entry_price": 4047.6848463369756,
+      "exit_price": 4052.96516162836,
+      "size": 0.01,
+      "stop_loss": 4052.955,
+      "take_profit": 4032.955,
+      "gross_pnl": -5.2803152913843405,
+      "commission": 0.14,
+      "net_pnl": -5.42031529138434,
+      "pnl_pips": -528.031529138434,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 6.4201536630243945,
+      "mfe": 0.31984633697584286,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4055.5005652904674,
+        "ema20": 4059.6881218697604,
+        "chop": 37.14666964449888,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "d45fc7cd",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4055.50 EMA20=4059.69 CHOP=37.15",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "ae3c25ad",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T14:10:00+00:00",
+      "exit_time": "2026-11-06T14:15:00+00:00",
+      "entry_price": 4036.607836928936,
+      "exit_price": 4037.995153077862,
+      "size": 0.01,
+      "stop_loss": 4041.8914999999997,
+      "take_profit": 4021.8914999999997,
+      "gross_pnl": -1.3873161489259473,
+      "commission": 0.14,
+      "net_pnl": -1.5273161489259475,
+      "pnl_pips": -138.73161489259473,
+      "duration_minutes": 5,
+      "exit_reason": "SL_HIT",
+      "mae": 1.3771630710639329,
+      "mfe": 5.492836928936413,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4047.734126834381,
+        "ema20": 4053.8225583026942,
+        "chop": 44.808788853528576,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "9f5627ca",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4047.73 EMA20=4053.82 CHOP=44.81",
+        "signal_type": "SELL",
+        "exit_reason": "SL_HIT"
+      }
+    },
+    {
+      "trade_id": "54ed0c5d",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T14:20:00+00:00",
+      "exit_time": "2026-11-06T14:25:00+00:00",
+      "entry_price": 4032.654875032126,
+      "exit_price": 4039.095134465665,
+      "size": 0.01,
+      "stop_loss": 4037.92,
+      "take_profit": 4017.92,
+      "gross_pnl": -6.440259433539268,
+      "commission": 0.14,
+      "net_pnl": -6.5802594335392675,
+      "pnl_pips": -644.0259433539268,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 8.74012496787418,
+      "mfe": 1.3798750321257103,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4043.164241174004,
+        "ema20": 4050.4417313997114,
+        "chop": 45.06391571056937,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "478e3c21",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4043.16 EMA20=4050.44 CHOP=45.06",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "857819fb",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-06T14:30:00+00:00",
+      "exit_time": "2026-11-06T14:35:00+00:00",
+      "entry_price": 4031.566849657443,
+      "exit_price": 4036.800140690727,
+      "size": 0.01,
+      "stop_loss": 4036.79,
+      "take_profit": 4016.79,
+      "gross_pnl": -5.2332910332838765,
+      "commission": 0.14,
+      "net_pnl": -5.373291033283876,
+      "pnl_pips": -523.3291033283876,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 10.178150342556819,
+      "mfe": 1.4018496574431083,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4040.213514351363,
+        "ema20": 4047.67429713219,
+        "chop": 47.61388153400169,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "6fc2d363",
+        "reason": "SELL_HF_M15_BREAKOUT: EMA9=4040.21 EMA20=4047.67 CHOP=47.61",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "24451e90",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T11:45:00+00:00",
+      "exit_time": "2026-11-09T12:00:00+00:00",
+      "entry_price": 4112.473153821675,
+      "exit_price": 4107.169839710472,
+      "size": 0.01,
+      "stop_loss": 4107.18,
+      "take_profit": 4127.18,
+      "gross_pnl": -5.303314111202781,
+      "commission": 0.14,
+      "net_pnl": -5.44331411120278,
+      "pnl_pips": -530.3314111202781,
+      "duration_minutes": 15,
+      "exit_reason": "SL",
+      "mae": 6.408153821675114,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4106.2521948912745,
+        "ema20": 4102.677475625901,
+        "chop": 37.915910545316905,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "5e9b7c76",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4106.25 EMA20=4102.68 CHOP=37.92",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "2524b938",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T12:20:00+00:00",
+      "exit_time": "2026-11-09T13:15:00+00:00",
+      "entry_price": 4112.998162971086,
+      "exit_price": 4127.6655,
+      "size": 0.01,
+      "stop_loss": 4107.6655,
+      "take_profit": 4127.6655,
+      "gross_pnl": 14.667337028914517,
+      "commission": 0.14,
+      "net_pnl": 14.527337028914516,
+      "pnl_pips": 1466.7337028914517,
+      "duration_minutes": 55,
+      "exit_reason": "TP",
+      "mae": 1.513162971085876,
+      "mfe": 15.908837028914604,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4109.091854830063,
+        "ema20": 4106.194179853082,
+        "chop": 48.50497606582676,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "c95c5fad",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4109.09 EMA20=4106.19 CHOP=48.50",
+        "signal_type": "BUY",
+        "exit_reason": "TP"
+      }
+    },
+    {
+      "trade_id": "92b2279e",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T13:20:00+00:00",
+      "exit_time": "2026-11-09T13:40:00+00:00",
+      "entry_price": 4128.695149716619,
+      "exit_price": 4123.268880964954,
+      "size": 0.01,
+      "stop_loss": 4123.279,
+      "take_profit": 4143.279,
+      "gross_pnl": -5.426268751664793,
+      "commission": 0.14,
+      "net_pnl": -5.566268751664793,
+      "pnl_pips": -542.6268751664793,
+      "duration_minutes": 20,
+      "exit_reason": "SL",
+      "mae": 9.49214971661877,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4120.713431452417,
+        "ema20": 4116.044833385274,
+        "chop": 46.89173319989334,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "c350e2de",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4120.71 EMA20=4116.04 CHOP=46.89",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "128b7788",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T13:55:00+00:00",
+      "exit_time": "2026-11-09T14:00:00+00:00",
+      "entry_price": 4127.435142850028,
+      "exit_price": 4122.06135375079,
+      "size": 0.01,
+      "stop_loss": 4122.0715,
+      "take_profit": 4142.0715,
+      "gross_pnl": -5.373789099237911,
+      "commission": 0.14,
+      "net_pnl": -5.51378909923791,
+      "pnl_pips": -537.3789099237911,
+      "duration_minutes": 5,
+      "exit_reason": "SL",
+      "mae": 5.650142850027805,
+      "mfe": 0.0,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4123.458394347732,
+        "ema20": 4120.257467956696,
+        "chop": 65.27683868642299,
+        "chop_regime": "CHOP_SIDEWAYS",
+        "signal_id": "b4dd489a",
+        "reason": "BUY_HF_PULLBACK: EMA9=4123.46 EMA20=4120.26 CHOP=65.28",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "f8eff1d5",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T14:20:00+00:00",
+      "exit_time": "2026-11-09T14:30:00+00:00",
+      "entry_price": 4128.905154579149,
+      "exit_price": 4123.7758704065245,
+      "size": 0.01,
+      "stop_loss": 4123.786,
+      "take_profit": 4143.786,
+      "gross_pnl": -5.129284172624466,
+      "commission": 0.14,
+      "net_pnl": -5.269284172624466,
+      "pnl_pips": -512.9284172624466,
+      "duration_minutes": 10,
+      "exit_reason": "SL",
+      "mae": 6.720154579148583,
+      "mfe": 1.2128454208514086,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4124.535550659865,
+        "ema20": 4122.044451222706,
+        "chop": 65.83939608716089,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "d84462df",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4124.54 EMA20=4122.04 CHOP=65.84",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "f5dd5a7b",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T16:05:00+00:00",
+      "exit_time": "2026-11-09T16:20:00+00:00",
+      "entry_price": 4125.365152387002,
+      "exit_price": 4120.044864410796,
+      "size": 0.01,
+      "stop_loss": 4120.055,
+      "take_profit": 4135.055,
+      "gross_pnl": -5.320287976205691,
+      "commission": 0.14,
+      "net_pnl": -5.460287976205691,
+      "pnl_pips": -532.0287976205691,
+      "duration_minutes": 15,
+      "exit_reason": "SL",
+      "mae": 6.750152387002345,
+      "mfe": 5.40984761299751,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4120.541897165886,
+        "ema20": 4120.257038055251,
+        "chop": 54.30259996192169,
+        "chop_regime": "CHOP_TRANSITION",
+        "signal_id": "49e6517a",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4120.54 EMA20=4120.26 CHOP=54.30",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "66b6d6c2",
+      "symbol": "XAUUSD",
+      "side": "SHORT",
+      "entry_time": "2026-11-09T17:15:00+00:00",
+      "exit_time": "2026-11-09T19:25:00+00:00",
+      "entry_price": 4105.696853549692,
+      "exit_price": 4110.99111860548,
+      "size": 0.01,
+      "stop_loss": 4110.981,
+      "take_profit": 4090.9809999999998,
+      "gross_pnl": -5.294265055787946,
+      "commission": 0.14,
+      "net_pnl": -5.434265055787946,
+      "pnl_pips": -529.4265055787946,
+      "duration_minutes": 130,
+      "exit_reason": "SL",
+      "mae": 6.955146450308349,
+      "mfe": 4.8848535496917975,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_PULLBACK",
+        "ema9": 4110.948996569757,
+        "ema20": 4114.512160545349,
+        "chop": 33.66660310075332,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "9df8bb70",
+        "reason": "SELL_HF_PULLBACK: EMA9=4110.95 EMA20=4114.51 CHOP=33.67",
+        "signal_type": "SELL",
+        "exit_reason": "SL"
+      }
+    },
+    {
+      "trade_id": "4c2a460a",
+      "symbol": "XAUUSD",
+      "side": "LONG",
+      "entry_time": "2026-11-09T20:10:00+00:00",
+      "exit_time": "2026-11-09T21:40:00+00:00",
+      "entry_price": 4139.185139355723,
+      "exit_price": 4133.99038407417,
+      "size": 0.01,
+      "stop_loss": 4134.0005,
+      "take_profit": 4154.0005,
+      "gross_pnl": -5.194755281552716,
+      "commission": 0.14,
+      "net_pnl": -5.334755281552716,
+      "pnl_pips": -519.4755281552716,
+      "duration_minutes": 90,
+      "exit_reason": "SL",
+      "mae": 5.308139355722233,
+      "mfe": 9.392860644277789,
+      "metadata": {
+        "strategy": "EMA9_20_CHOP_Scalp_Gold_M5",
+        "scenario": "HF_M15_BREAKOUT",
+        "ema9": 4128.434187395998,
+        "ema20": 4119.979955813164,
+        "chop": 30.892129711503006,
+        "chop_regime": "CHOP_EXHAUSTED",
+        "signal_id": "5bca0334",
+        "reason": "BUY_HF_M15_BREAKOUT: EMA9=4128.43 EMA20=4119.98 CHOP=30.89",
+        "signal_type": "BUY",
+        "exit_reason": "SL"
+      }
+    }
+  ],
+  "equity_curve": [
+    [
+      "2026-11-02T00:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T00:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T01:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T02:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T03:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T04:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T05:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T06:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T07:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T08:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:30:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:35:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:40:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:45:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:50:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T09:55:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:00:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:05:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:10:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:15:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:20:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:25:00+00:00",
+      1000.0
+    ],
+    [
+      "2026-11-02T10:30:00+00:00",
+      999.93
+    ],
+    [
+      "2026-11-02T10:35:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T10:40:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T10:45:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T10:50:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T10:55:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:00:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:05:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:10:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:15:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:20:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:25:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:30:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:35:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:40:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:45:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:50:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T11:55:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T12:00:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T12:05:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T12:10:00+00:00",
+      994.8301704064672
+    ],
+    [
+      "2026-11-02T12:15:00+00:00",
+      994.7601704064672
+    ],
+    [
+      "2026-11-02T12:20:00+00:00",
+      994.2510051924731
+    ],
+    [
+      "2026-11-02T12:25:00+00:00",
+      992.7410051924729
+    ],
+    [
+      "2026-11-02T12:30:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T12:35:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T12:40:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T12:45:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T12:50:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T12:55:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:00:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:05:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:10:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:15:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:20:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:25:00+00:00",
+      989.4453367632682
+    ],
+    [
+      "2026-11-02T13:30:00+00:00",
+      989.3753367632681
+    ],
+    [
+      "2026-11-02T13:35:00+00:00",
+      999.1591704608438
+    ],
+    [
+      "2026-11-02T13:40:00+00:00",
+      999.0891704608438
+    ],
+    [
+      "2026-11-02T13:45:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T13:50:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T13:55:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:00:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:05:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:10:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:15:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:20:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:25:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:30:00+00:00",
+      1013.3145157586691
+    ],
+    [
+      "2026-11-02T14:35:00+00:00",
+      1013.2445157586691
+    ],
+    [
+      "2026-11-02T14:40:00+00:00",
+      1010.4973674940712
+    ],
+    [
+      "2026-11-02T14:45:00+00:00",
+      1017.4173674940713
+    ],
+    [
+      "2026-11-02T14:50:00+00:00",
+      1020.9503674940712
+    ],
+    [
+      "2026-11-02T14:55:00+00:00",
+      1020.1173674940711
+    ],
+    [
+      "2026-11-02T15:00:00+00:00",
+      1013.2803674940711
+    ],
+    [
+      "2026-11-02T15:05:00+00:00",
+      1013.0773674940712
+    ],
+    [
+      "2026-11-02T15:10:00+00:00",
+      1011.6473674940713
+    ],
+    [
+      "2026-11-02T15:15:00+00:00",
+      1013.0903674940711
+    ],
+    [
+      "2026-11-02T15:20:00+00:00",
+      1012.0773674940712
+    ],
+    [
+      "2026-11-02T15:25:00+00:00",
+      1010.4573674940713
+    ],
+    [
+      "2026-11-02T15:30:00+00:00",
+      1008.0057191854473
+    ],
+    [
+      "2026-11-02T15:35:00+00:00",
+      1008.0057191854473
+    ],
+    [
+      "2026-11-02T15:40:00+00:00",
+      1008.0057191854473
+    ],
+    [
+      "2026-11-02T15:45:00+00:00",
+      1007.9357191854473
+    ],
+    [
+      "2026-11-02T15:50:00+00:00",
+      1006.9485780101126
+    ],
+    [
+      "2026-11-02T15:55:00+00:00",
+      1005.3785780101124
+    ],
+    [
+      "2026-11-02T16:00:00+00:00",
+      1004.9855780101124
+    ],
+    [
+      "2026-11-02T16:05:00+00:00",
+      1006.9555780101126
+    ],
+    [
+      "2026-11-02T16:10:00+00:00",
+      1008.2745780101126
+    ],
+    [
+      "2026-11-02T16:15:00+00:00",
+      1010.6255780101127
+    ],
+    [
+      "2026-11-02T16:20:00+00:00",
+      1011.5065780101125
+    ],
+    [
+      "2026-11-02T16:25:00+00:00",
+      1011.4345780101124
+    ],
+    [
+      "2026-11-02T16:30:00+00:00",
+      1015.3955780101127
+    ],
+    [
+      "2026-11-02T16:35:00+00:00",
+      1016.9755780101126
+    ],
+    [
+      "2026-11-02T16:40:00+00:00",
+      1016.6055780101127
+    ],
+    [
+      "2026-11-02T16:45:00+00:00",
+      1016.0755780101125
+    ],
+    [
+      "2026-11-02T16:50:00+00:00",
+      1015.0085780101125
+    ],
+    [
+      "2026-11-02T16:55:00+00:00",
+      1015.1555780101124
+    ],
+    [
+      "2026-11-02T17:00:00+00:00",
+      1015.6055780101127
+    ],
+    [
+      "2026-11-02T17:05:00+00:00",
+      1015.8855780101125
+    ],
+    [
+      "2026-11-02T17:10:00+00:00",
+      1015.0985780101126
+    ],
+    [
+      "2026-11-02T17:15:00+00:00",
+      1014.9085780101126
+    ],
+    [
+      "2026-11-02T17:20:00+00:00",
+      1012.1695780101126
+    ],
+    [
+      "2026-11-02T17:25:00+00:00",
+      1006.7885780101127
+    ],
+    [
+      "2026-11-02T17:30:00+00:00",
+      1005.8155780101127
+    ],
+    [
+      "2026-11-02T17:35:00+00:00",
+      1006.1245780101125
+    ],
+    [
+      "2026-11-02T17:40:00+00:00",
+      1003.2355780101124
+    ],
+    [
+      "2026-11-02T17:45:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T17:50:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T17:55:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:00:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:05:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:10:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:15:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:20:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:25:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:30:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:35:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:40:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:45:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:50:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T18:55:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:00:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:05:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:10:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:15:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:20:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:25:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:30:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:35:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:40:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:45:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:50:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T19:55:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T20:00:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T20:05:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T20:10:00+00:00",
+      1002.6254381123622
+    ],
+    [
+      "2026-11-02T20:15:00+00:00",
+      1002.5554381123621
+    ],
+    [
+      "2026-11-02T20:20:00+00:00",
+      1000.7062903849779
+    ],
+    [
+      "2026-11-02T20:25:00+00:00",
+      1001.876290384978
+    ],
+    [
+      "2026-11-02T20:30:00+00:00",
+      1003.8662903849782
+    ],
+    [
+      "2026-11-02T20:35:00+00:00",
+      1002.1892903849781
+    ],
+    [
+      "2026-11-02T20:40:00+00:00",
+      1000.7162903849782
+    ],
+    [
+      "2026-11-02T20:45:00+00:00",
+      999.916290384978
+    ],
+    [
+      "2026-11-02T20:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T20:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T21:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-02T23:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T00:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T01:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T02:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T03:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T04:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T05:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T06:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T07:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T08:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:25:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:30:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:35:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:40:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:45:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:50:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T09:55:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:00:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:05:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:10:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:15:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:20:00+00:00",
+      997.2456762217364
+    ],
+    [
+      "2026-11-03T10:25:00+00:00",
+      997.1756762217364
+    ],
+    [
+      "2026-11-03T10:30:00+00:00",
+      996.2625001888595
+    ],
+    [
+      "2026-11-03T10:35:00+00:00",
+      999.0725001888594
+    ],
+    [
+      "2026-11-03T10:40:00+00:00",
+      996.7425001888595
+    ],
+    [
+      "2026-11-03T10:45:00+00:00",
+      995.1955001888595
+    ],
+    [
+      "2026-11-03T10:50:00+00:00",
+      997.6815001888598
+    ],
+    [
+      "2026-11-03T10:55:00+00:00",
+      995.0725001888594
+    ],
+    [
+      "2026-11-03T11:00:00+00:00",
+      995.7825001888594
+    ],
+    [
+      "2026-11-03T11:05:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:10:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:15:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:20:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:25:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:30:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:35:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:40:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:45:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:50:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T11:55:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T12:00:00+00:00",
+      991.8088571960111
+    ],
+    [
+      "2026-11-03T12:05:00+00:00",
+      991.738857196011
+    ],
+    [
+      "2026-11-03T12:10:00+00:00",
+      988.1287110778209
+    ],
+    [
+      "2026-11-03T12:15:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:20:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:25:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:30:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:35:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:40:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:45:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:50:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T12:55:00+00:00",
+      986.3900632884177
+    ],
+    [
+      "2026-11-03T13:00:00+00:00",
+      986.3200632884176
+    ],
+    [
+      "2026-11-03T13:05:00+00:00",
+      988.8199406461607
+    ],
+    [
+      "2026-11-03T13:10:00+00:00",
+      990.3649406461608
+    ],
+    [
+      "2026-11-03T13:15:00+00:00",
+      988.7999406461607
+    ],
+    [
+      "2026-11-03T13:20:00+00:00",
+      983.6089406461605
+    ],
+    [
+      "2026-11-03T13:25:00+00:00",
+      1000.9994406461606
+    ],
+    [
+      "2026-11-03T13:30:00+00:00",
+      1000.9294406461605
+    ],
+    [
+      "2026-11-03T13:35:00+00:00",
+      1008.0692973585311
+    ],
+    [
+      "2026-11-03T13:40:00+00:00",
+      1010.5092973585312
+    ],
+    [
+      "2026-11-03T13:45:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T13:50:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T13:55:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:00:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:05:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:10:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:15:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:20:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:25:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:30:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:35:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:40:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:45:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:50:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T14:55:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:00:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:05:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:10:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:15:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:20:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:25:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:30:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:35:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:40:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:45:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:50:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T15:55:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:00:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:05:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:10:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:15:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:20:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:25:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:30:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:35:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:40:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:45:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:50:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T16:55:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:00:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:05:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:10:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:15:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:20:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:25:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:30:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:35:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:40:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:45:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:50:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T17:55:00+00:00",
+      1015.6092973585307
+    ],
+    [
+      "2026-11-03T18:00:00+00:00",
+      1015.5392973585307
+    ],
+    [
+      "2026-11-03T18:05:00+00:00",
+      1017.0991455641591
+    ],
+    [
+      "2026-11-03T18:10:00+00:00",
+      1016.3881455641589
+    ],
+    [
+      "2026-11-03T18:15:00+00:00",
+      1014.5241455641589
+    ],
+    [
+      "2026-11-03T18:20:00+00:00",
+      1013.6491455641589
+    ],
+    [
+      "2026-11-03T18:25:00+00:00",
+      1012.6691455641588
+    ],
+    [
+      "2026-11-03T18:30:00+00:00",
+      1014.4791455641588
+    ],
+    [
+      "2026-11-03T18:35:00+00:00",
+      1010.297145564159
+    ],
+    [
+      "2026-11-03T18:40:00+00:00",
+      1010.1764868743303
+    ],
+    [
+      "2026-11-03T18:45:00+00:00",
+      1010.1764868743303
+    ],
+    [
+      "2026-11-03T18:50:00+00:00",
+      1010.1764868743303
+    ],
+    [
+      "2026-11-03T18:55:00+00:00",
+      1010.1064868743302
+    ],
+    [
+      "2026-11-03T19:00:00+00:00",
+      1009.3853389529951
+    ],
+    [
+      "2026-11-03T19:05:00+00:00",
+      1009.9193389529952
+    ],
+    [
+      "2026-11-03T19:10:00+00:00",
+      1010.842338952995
+    ],
+    [
+      "2026-11-03T19:15:00+00:00",
+      1012.3253389529951
+    ],
+    [
+      "2026-11-03T19:20:00+00:00",
+      1013.8453389529951
+    ],
+    [
+      "2026-11-03T19:25:00+00:00",
+      1011.8553389529953
+    ],
+    [
+      "2026-11-03T19:30:00+00:00",
+      1012.7973389529953
+    ],
+    [
+      "2026-11-03T19:35:00+00:00",
+      1012.2143389529953
+    ],
+    [
+      "2026-11-03T19:40:00+00:00",
+      1012.695338952995
+    ],
+    [
+      "2026-11-03T19:45:00+00:00",
+      1012.1553389529951
+    ],
+    [
+      "2026-11-03T19:50:00+00:00",
+      1015.215338952995
+    ],
+    [
+      "2026-11-03T19:55:00+00:00",
+      1016.0953389529951
+    ],
+    [
+      "2026-11-03T20:00:00+00:00",
+      1017.6553389529951
+    ],
+    [
+      "2026-11-03T20:05:00+00:00",
+      1016.0653389529954
+    ],
+    [
+      "2026-11-03T20:10:00+00:00",
+      1018.6453389529953
+    ],
+    [
+      "2026-11-03T20:15:00+00:00",
+      1015.0353389529952
+    ],
+    [
+      "2026-11-03T20:20:00+00:00",
+      1014.8753389529953
+    ],
+    [
+      "2026-11-03T20:25:00+00:00",
+      1014.5953389529951
+    ],
+    [
+      "2026-11-03T20:30:00+00:00",
+      1015.985338952995
+    ],
+    [
+      "2026-11-03T20:35:00+00:00",
+      1016.9153389529953
+    ],
+    [
+      "2026-11-03T20:40:00+00:00",
+      1016.505338952995
+    ],
+    [
+      "2026-11-03T20:45:00+00:00",
+      1014.5753389529951
+    ],
+    [
+      "2026-11-03T20:50:00+00:00",
+      1015.474338952995
+    ],
+    [
+      "2026-11-03T20:55:00+00:00",
+      1015.8053389529952
+    ],
+    [
+      "2026-11-03T21:00:00+00:00",
+      1015.8953389529953
+    ],
+    [
+      "2026-11-03T21:05:00+00:00",
+      1014.5303389529951
+    ],
+    [
+      "2026-11-03T21:10:00+00:00",
+      1014.5553389529952
+    ],
+    [
+      "2026-11-03T21:15:00+00:00",
+      1013.5883389529951
+    ],
+    [
+      "2026-11-03T21:20:00+00:00",
+      1012.4353389529953
+    ],
+    [
+      "2026-11-03T21:25:00+00:00",
+      1009.5263389529952
+    ],
+    [
+      "2026-11-03T21:30:00+00:00",
+      1008.8053389529952
+    ],
+    [
+      "2026-11-03T21:35:00+00:00",
+      1008.5843389529952
+    ],
+    [
+      "2026-11-03T21:40:00+00:00",
+      1007.7853389529952
+    ],
+    [
+      "2026-11-03T21:45:00+00:00",
+      1008.804338952995
+    ],
+    [
+      "2026-11-03T21:50:00+00:00",
+      1007.8453389529951
+    ],
+    [
+      "2026-11-03T21:55:00+00:00",
+      1006.764338952995
+    ],
+    [
+      "2026-11-03T23:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-03T23:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T00:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T01:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T02:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T03:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T04:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T05:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T06:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T07:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T08:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:15:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:20:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:25:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:30:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:35:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:40:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:45:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:50:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T09:55:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T10:00:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T10:05:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T10:10:00+00:00",
+      1004.8701185353787
+    ],
+    [
+      "2026-11-04T10:15:00+00:00",
+      1004.8001185353786
+    ],
+    [
+      "2026-11-04T10:20:00+00:00",
+      1004.2789507648357
+    ],
+    [
+      "2026-11-04T10:25:00+00:00",
+      1003.893950764836
+    ],
+    [
+      "2026-11-04T10:30:00+00:00",
+      1001.498950764836
+    ],
+    [
+      "2026-11-04T10:35:00+00:00",
+      1001.728950764836
+    ],
+    [
+      "2026-11-04T10:40:00+00:00",
+      999.5292991152564
+    ],
+    [
+      "2026-11-04T10:45:00+00:00",
+      999.5292991152564
+    ],
+    [
+      "2026-11-04T10:50:00+00:00",
+      999.5292991152564
+    ],
+    [
+      "2026-11-04T10:55:00+00:00",
+      999.5292991152564
+    ],
+    [
+      "2026-11-04T11:00:00+00:00",
+      999.4592991152564
+    ],
+    [
+      "2026-11-04T11:05:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:10:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:15:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:20:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:25:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:30:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:35:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:40:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:45:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:50:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T11:55:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:00:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:05:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:10:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:15:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:20:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:25:00+00:00",
+      994.1439613964287
+    ],
+    [
+      "2026-11-04T12:30:00+00:00",
+      994.0739613964287
+    ],
+    [
+      "2026-11-04T12:35:00+00:00",
+      988.6782037711318
+    ],
+    [
+      "2026-11-04T12:40:00+00:00",
+      988.6782037711318
+    ],
+    [
+      "2026-11-04T12:45:00+00:00",
+      988.6782037711318
+    ],
+    [
+      "2026-11-04T12:50:00+00:00",
+      988.6782037711318
+    ],
+    [
+      "2026-11-04T12:55:00+00:00",
+      988.6782037711318
+    ],
+    [
+      "2026-11-04T13:00:00+00:00",
+      988.6082037711318
+    ],
+    [
+      "2026-11-04T13:05:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:10:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:15:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:20:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:25:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:30:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:35:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:40:00+00:00",
+      983.18791559016
+    ],
+    [
+      "2026-11-04T13:45:00+00:00",
+      983.1179155901599
+    ],
+    [
+      "2026-11-04T13:50:00+00:00",
+      977.7466200817248
+    ],
+    [
+      "2026-11-04T13:55:00+00:00",
+      977.7466200817248
+    ],
+    [
+      "2026-11-04T14:00:00+00:00",
+      977.6766200817248
+    ],
+    [
+      "2026-11-04T14:05:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:10:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:15:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:20:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:25:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:30:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:35:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:40:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:45:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:50:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T14:55:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:00:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:05:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:10:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:15:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:20:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:25:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:30:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:35:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:40:00+00:00",
+      972.2858088985929
+    ],
+    [
+      "2026-11-04T15:45:00+00:00",
+      972.2158088985929
+    ],
+    [
+      "2026-11-04T15:50:00+00:00",
+      977.8956548946325
+    ],
+    [
+      "2026-11-04T15:55:00+00:00",
+      980.7756548946326
+    ],
+    [
+      "2026-11-04T16:00:00+00:00",
+      980.1656548946324
+    ],
+    [
+      "2026-11-04T16:05:00+00:00",
+      977.2256548946328
+    ],
+    [
+      "2026-11-04T16:10:00+00:00",
+      977.8256548946327
+    ],
+    [
+      "2026-11-04T16:15:00+00:00",
+      974.8246548946325
+    ],
+    [
+      "2026-11-04T16:20:00+00:00",
+      972.4446548946324
+    ],
+    [
+      "2026-11-04T16:25:00+00:00",
+      973.2656548946328
+    ],
+    [
+      "2026-11-04T16:30:00+00:00",
+      980.0456548946325
+    ],
+    [
+      "2026-11-04T16:35:00+00:00",
+      987.1406548946325
+    ],
+    [
+      "2026-11-04T16:40:00+00:00",
+      987.1406548946325
+    ],
+    [
+      "2026-11-04T16:45:00+00:00",
+      987.0706548946324
+    ],
+    [
+      "2026-11-04T16:50:00+00:00",
+      988.9905292439986
+    ],
+    [
+      "2026-11-04T16:55:00+00:00",
+      993.5905292439985
+    ],
+    [
+      "2026-11-04T17:00:00+00:00",
+      991.0295292439984
+    ],
+    [
+      "2026-11-04T17:05:00+00:00",
+      993.5095292439984
+    ],
+    [
+      "2026-11-04T17:10:00+00:00",
+      992.0995292439985
+    ],
+    [
+      "2026-11-04T17:15:00+00:00",
+      991.0105292439986
+    ],
+    [
+      "2026-11-04T17:20:00+00:00",
+      992.5225292439987
+    ],
+    [
+      "2026-11-04T17:25:00+00:00",
+      992.7625292439985
+    ],
+    [
+      "2026-11-04T17:30:00+00:00",
+      995.9275292439985
+    ],
+    [
+      "2026-11-04T17:35:00+00:00",
+      994.8105292439988
+    ],
+    [
+      "2026-11-04T17:40:00+00:00",
+      996.4505292439986
+    ],
+    [
+      "2026-11-04T17:45:00+00:00",
+      996.7405292439986
+    ],
+    [
+      "2026-11-04T17:50:00+00:00",
+      992.1705292439984
+    ],
+    [
+      "2026-11-04T17:55:00+00:00",
+      993.1805292439986
+    ],
+    [
+      "2026-11-04T18:00:00+00:00",
+      994.0505292439985
+    ],
+    [
+      "2026-11-04T18:05:00+00:00",
+      995.1205292439987
+    ],
+    [
+      "2026-11-04T18:10:00+00:00",
+      995.4095292439985
+    ],
+    [
+      "2026-11-04T18:15:00+00:00",
+      992.6105292439985
+    ],
+    [
+      "2026-11-04T18:20:00+00:00",
+      992.5305292439986
+    ],
+    [
+      "2026-11-04T18:25:00+00:00",
+      989.8225292439985
+    ],
+    [
+      "2026-11-04T18:30:00+00:00",
+      992.1705292439984
+    ],
+    [
+      "2026-11-04T18:35:00+00:00",
+      988.3205292439985
+    ],
+    [
+      "2026-11-04T18:40:00+00:00",
+      989.1835292439984
+    ],
+    [
+      "2026-11-04T18:45:00+00:00",
+      987.8905292439987
+    ],
+    [
+      "2026-11-04T18:50:00+00:00",
+      988.6825292439986
+    ],
+    [
+      "2026-11-04T18:55:00+00:00",
+      988.2905292439988
+    ],
+    [
+      "2026-11-04T19:00:00+00:00",
+      986.7605292439986
+    ],
+    [
+      "2026-11-04T19:05:00+00:00",
+      989.7625292439985
+    ],
+    [
+      "2026-11-04T19:10:00+00:00",
+      987.9605292439984
+    ],
+    [
+      "2026-11-04T19:15:00+00:00",
+      988.8025292439985
+    ],
+    [
+      "2026-11-04T19:20:00+00:00",
+      988.3505292439987
+    ],
+    [
+      "2026-11-04T19:25:00+00:00",
+      987.6505292439984
+    ],
+    [
+      "2026-11-04T19:30:00+00:00",
+      983.8325292439987
+    ],
+    [
+      "2026-11-04T19:35:00+00:00",
+      985.5905292439985
+    ],
+    [
+      "2026-11-04T19:40:00+00:00",
+      983.9405292439984
+    ],
+    [
+      "2026-11-04T19:45:00+00:00",
+      984.0205292439988
+    ],
+    [
+      "2026-11-04T19:50:00+00:00",
+      985.4995292439986
+    ],
+    [
+      "2026-11-04T19:55:00+00:00",
+      985.0975292439986
+    ],
+    [
+      "2026-11-04T20:00:00+00:00",
+      990.5005292439984
+    ],
+    [
+      "2026-11-04T20:05:00+00:00",
+      991.5155292439987
+    ],
+    [
+      "2026-11-04T20:10:00+00:00",
+      990.6305292439985
+    ],
+    [
+      "2026-11-04T20:15:00+00:00",
+      992.5005292439984
+    ],
+    [
+      "2026-11-04T20:20:00+00:00",
+      989.4405292439984
+    ],
+    [
+      "2026-11-04T20:25:00+00:00",
+      989.8605292439985
+    ],
+    [
+      "2026-11-04T20:30:00+00:00",
+      992.9305292439986
+    ],
+    [
+      "2026-11-04T20:35:00+00:00",
+      990.4005292439984
+    ],
+    [
+      "2026-11-04T20:40:00+00:00",
+      987.8605292439985
+    ],
+    [
+      "2026-11-04T20:45:00+00:00",
+      987.3405292439985
+    ],
+    [
+      "2026-11-04T20:50:00+00:00",
+      987.0405292439988
+    ],
+    [
+      "2026-11-04T20:55:00+00:00",
+      991.1825292439986
+    ],
+    [
+      "2026-11-04T21:00:00+00:00",
+      989.8065292439984
+    ],
+    [
+      "2026-11-04T21:05:00+00:00",
+      991.5805292439987
+    ],
+    [
+      "2026-11-04T21:10:00+00:00",
+      992.1525292439984
+    ],
+    [
+      "2026-11-04T21:15:00+00:00",
+      991.8095292439986
+    ],
+    [
+      "2026-11-04T21:20:00+00:00",
+      991.1805292439986
+    ],
+    [
+      "2026-11-04T21:25:00+00:00",
+      988.1205292439987
+    ],
+    [
+      "2026-11-04T21:30:00+00:00",
+      987.6325292439984
+    ],
+    [
+      "2026-11-04T21:35:00+00:00",
+      986.2475292439987
+    ],
+    [
+      "2026-11-04T21:40:00+00:00",
+      987.0005292439984
+    ],
+    [
+      "2026-11-04T21:45:00+00:00",
+      987.1825292439986
+    ],
+    [
+      "2026-11-04T21:50:00+00:00",
+      985.8325292439987
+    ],
+    [
+      "2026-11-04T21:55:00+00:00",
+      988.4605292439984
+    ],
+    [
+      "2026-11-04T23:00:00+00:00",
+      991.2955292439984
+    ],
+    [
+      "2026-11-04T23:05:00+00:00",
+      987.5205292439988
+    ],
+    [
+      "2026-11-04T23:10:00+00:00",
+      988.2235292439988
+    ],
+    [
+      "2026-11-04T23:15:00+00:00",
+      990.1665292439985
+    ],
+    [
+      "2026-11-04T23:20:00+00:00",
+      989.9805292439984
+    ],
+    [
+      "2026-11-04T23:25:00+00:00",
+      989.9405292439984
+    ],
+    [
+      "2026-11-04T23:30:00+00:00",
+      989.6805292439986
+    ],
+    [
+      "2026-11-04T23:35:00+00:00",
+      990.7505292439984
+    ],
+    [
+      "2026-11-04T23:40:00+00:00",
+      991.5705292439985
+    ],
+    [
+      "2026-11-04T23:45:00+00:00",
+      993.8405292439985
+    ],
+    [
+      "2026-11-04T23:50:00+00:00",
+      995.4305292439986
+    ],
+    [
+      "2026-11-04T23:55:00+00:00",
+      992.7205292439986
+    ],
+    [
+      "2026-11-05T00:00:00+00:00",
+      990.0605292439988
+    ],
+    [
+      "2026-11-05T00:05:00+00:00",
+      990.9205292439984
+    ],
+    [
+      "2026-11-05T00:10:00+00:00",
+      991.4155292439988
+    ],
+    [
+      "2026-11-05T00:15:00+00:00",
+      1001.3105292439988
+    ],
+    [
+      "2026-11-05T00:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T00:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T01:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T02:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T03:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T04:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T05:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T06:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T07:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T08:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:45:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:50:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T09:55:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:00:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:05:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:10:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:15:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:20:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:25:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:30:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:35:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:40:00+00:00",
+      1001.6905292439985
+    ],
+    [
+      "2026-11-05T10:45:00+00:00",
+      1001.6205292439985
+    ],
+    [
+      "2026-11-05T10:50:00+00:00",
+      1003.6323820622932
+    ],
+    [
+      "2026-11-05T10:55:00+00:00",
+      1002.9423820622936
+    ],
+    [
+      "2026-11-05T11:00:00+00:00",
+      1000.752382062294
+    ],
+    [
+      "2026-11-05T11:05:00+00:00",
+      1000.3823820622932
+    ],
+    [
+      "2026-11-05T11:10:00+00:00",
+      1004.7903820622936
+    ],
+    [
+      "2026-11-05T11:15:00+00:00",
+      1009.3403820622938
+    ],
+    [
+      "2026-11-05T11:20:00+00:00",
+      1009.9223820622932
+    ],
+    [
+      "2026-11-05T11:25:00+00:00",
+      1006.6623820622939
+    ],
+    [
+      "2026-11-05T11:30:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T11:35:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T11:40:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T11:45:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T11:50:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T11:55:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:00:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:05:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:10:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:15:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:20:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:25:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:30:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:35:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:40:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:45:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:50:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T12:55:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T13:00:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T13:05:00+00:00",
+      1006.7422234170999
+    ],
+    [
+      "2026-11-05T13:10:00+00:00",
+      1006.6722234170999
+    ],
+    [
+      "2026-11-05T13:15:00+00:00",
+      1008.0820901363701
+    ],
+    [
+      "2026-11-05T13:20:00+00:00",
+      1008.0820901363701
+    ],
+    [
+      "2026-11-05T13:25:00+00:00",
+      1007.7910901363699
+    ],
+    [
+      "2026-11-05T13:30:00+00:00",
+      1010.0920901363694
+    ],
+    [
+      "2026-11-05T13:35:00+00:00",
+      1003.1820901363695
+    ],
+    [
+      "2026-11-05T13:40:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T13:45:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T13:50:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T13:55:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:00:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:05:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:10:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:15:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:20:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:25:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:30:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:35:00+00:00",
+      1001.3119552315413
+    ],
+    [
+      "2026-11-05T14:40:00+00:00",
+      1001.2419552315413
+    ],
+    [
+      "2026-11-05T14:45:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T14:50:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T14:55:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T15:00:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T15:05:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T15:10:00+00:00",
+      1021.3938155800793
+    ],
+    [
+      "2026-11-05T15:15:00+00:00",
+      1021.3238155800792
+    ],
+    [
+      "2026-11-05T15:20:00+00:00",
+      1025.84356752477
+    ],
+    [
+      "2026-11-05T15:25:00+00:00",
+      1025.84356752477
+    ],
+    [
+      "2026-11-05T15:30:00+00:00",
+      1025.77356752477
+    ],
+    [
+      "2026-11-05T15:35:00+00:00",
+      1019.885307688218
+    ],
+    [
+      "2026-11-05T15:40:00+00:00",
+      1019.8153076882179
+    ],
+    [
+      "2026-11-05T15:45:00+00:00",
+      1019.9751491816166
+    ],
+    [
+      "2026-11-05T15:50:00+00:00",
+      1034.540149181616
+    ],
+    [
+      "2026-11-05T15:55:00+00:00",
+      1034.470149181616
+    ],
+    [
+      "2026-11-05T16:00:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:05:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:10:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:15:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:20:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:25:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:30:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:35:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:40:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:45:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:50:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T16:55:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:00:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:05:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:10:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:15:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:20:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:25:00+00:00",
+      1029.0084485924986
+    ],
+    [
+      "2026-11-05T17:30:00+00:00",
+      1028.9384485924986
+    ],
+    [
+      "2026-11-05T17:35:00+00:00",
+      1035.2383034333554
+    ],
+    [
+      "2026-11-05T17:40:00+00:00",
+      1034.5383034333556
+    ],
+    [
+      "2026-11-05T17:45:00+00:00",
+      1033.9183034333557
+    ],
+    [
+      "2026-11-05T17:50:00+00:00",
+      1034.808303433356
+    ],
+    [
+      "2026-11-05T17:55:00+00:00",
+      1035.5383034333556
+    ],
+    [
+      "2026-11-05T18:00:00+00:00",
+      1043.5933034333557
+    ],
+    [
+      "2026-11-05T18:05:00+00:00",
+      1043.5233034333557
+    ],
+    [
+      "2026-11-05T18:10:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:15:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:20:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:25:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:30:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:35:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:40:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:45:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:50:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T18:55:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T19:00:00+00:00",
+      1038.1840435340523
+    ],
+    [
+      "2026-11-05T19:05:00+00:00",
+      1038.1140435340524
+    ],
+    [
+      "2026-11-05T19:10:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:15:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:20:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:25:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:30:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:35:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:40:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:45:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:50:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T19:55:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:00:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:05:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:10:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:15:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:20:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:25:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:30:00+00:00",
+      1032.8387421484185
+    ],
+    [
+      "2026-11-05T20:35:00+00:00",
+      1032.7687421484186
+    ],
+    [
+      "2026-11-05T20:40:00+00:00",
+      1034.5986233501678
+    ],
+    [
+      "2026-11-05T20:45:00+00:00",
+      1036.4286233501678
+    ],
+    [
+      "2026-11-05T20:50:00+00:00",
+      1032.9406233501675
+    ],
+    [
+      "2026-11-05T20:55:00+00:00",
+      1036.5886233501676
+    ],
+    [
+      "2026-11-05T21:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T21:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-05T23:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T00:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T01:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T02:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T03:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T04:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T05:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T06:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T07:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T08:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T09:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:30:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:35:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:40:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:45:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:50:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T10:55:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:00:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:05:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:10:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:15:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:20:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:25:00+00:00",
+      1042.3891233501677
+    ],
+    [
+      "2026-11-06T11:30:00+00:00",
+      1042.3191233501677
+    ],
+    [
+      "2026-11-06T11:35:00+00:00",
+      1040.9919832988382
+    ],
+    [
+      "2026-11-06T11:40:00+00:00",
+      1041.880983298838
+    ],
+    [
+      "2026-11-06T11:45:00+00:00",
+      1039.5789832988382
+    ],
+    [
+      "2026-11-06T11:50:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T11:55:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:00:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:05:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:10:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:15:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:20:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:25:00+00:00",
+      1037.0348534808459
+    ],
+    [
+      "2026-11-06T12:30:00+00:00",
+      1036.964853480846
+    ],
+    [
+      "2026-11-06T12:35:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T12:40:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T12:45:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T12:50:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T12:55:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T13:00:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T13:05:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T13:10:00+00:00",
+      1031.8145422967605
+    ],
+    [
+      "2026-11-06T13:15:00+00:00",
+      1031.7445422967605
+    ],
+    [
+      "2026-11-06T13:20:00+00:00",
+      1026.3842322646688
+    ],
+    [
+      "2026-11-06T13:25:00+00:00",
+      1026.3142322646688
+    ],
+    [
+      "2026-11-06T13:30:00+00:00",
+      1041.0289463734098
+    ],
+    [
+      "2026-11-06T13:35:00+00:00",
+      1040.9589463734098
+    ],
+    [
+      "2026-11-06T13:40:00+00:00",
+      1035.1761113642501
+    ],
+    [
+      "2026-11-06T13:45:00+00:00",
+      1035.1061113642502
+    ],
+    [
+      "2026-11-06T13:50:00+00:00",
+      1029.755796072866
+    ],
+    [
+      "2026-11-06T13:55:00+00:00",
+      1029.755796072866
+    ],
+    [
+      "2026-11-06T14:00:00+00:00",
+      1029.755796072866
+    ],
+    [
+      "2026-11-06T14:05:00+00:00",
+      1029.755796072866
+    ],
+    [
+      "2026-11-06T14:10:00+00:00",
+      1029.685796072866
+    ],
+    [
+      "2026-11-06T14:15:00+00:00",
+      1028.22847992394
+    ],
+    [
+      "2026-11-06T14:20:00+00:00",
+      1028.1584799239401
+    ],
+    [
+      "2026-11-06T14:25:00+00:00",
+      1021.6482204904008
+    ],
+    [
+      "2026-11-06T14:30:00+00:00",
+      1021.5782204904008
+    ],
+    [
+      "2026-11-06T14:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T14:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T14:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T14:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T14:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T15:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T16:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T17:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T18:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T19:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T20:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-06T21:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-08T23:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T00:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T01:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T02:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T03:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T04:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T05:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T06:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T07:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T08:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T09:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:45:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:50:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T10:55:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:00:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:05:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:10:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:15:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:20:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:25:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:30:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:35:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:40:00+00:00",
+      1016.2749294571169
+    ],
+    [
+      "2026-11-09T11:45:00+00:00",
+      1016.2049294571168
+    ],
+    [
+      "2026-11-09T11:50:00+00:00",
+      1012.7857756354422
+    ],
+    [
+      "2026-11-09T11:55:00+00:00",
+      1011.9657756354425
+    ],
+    [
+      "2026-11-09T12:00:00+00:00",
+      1010.831615345914
+    ],
+    [
+      "2026-11-09T12:05:00+00:00",
+      1010.831615345914
+    ],
+    [
+      "2026-11-09T12:10:00+00:00",
+      1010.831615345914
+    ],
+    [
+      "2026-11-09T12:15:00+00:00",
+      1010.831615345914
+    ],
+    [
+      "2026-11-09T12:20:00+00:00",
+      1010.7616153459139
+    ],
+    [
+      "2026-11-09T12:25:00+00:00",
+      1011.9284523748283
+    ],
+    [
+      "2026-11-09T12:30:00+00:00",
+      1012.3884523748284
+    ],
+    [
+      "2026-11-09T12:35:00+00:00",
+      1015.690452374828
+    ],
+    [
+      "2026-11-09T12:40:00+00:00",
+      1014.9784523748285
+    ],
+    [
+      "2026-11-09T12:45:00+00:00",
+      1017.9004523748281
+    ],
+    [
+      "2026-11-09T12:50:00+00:00",
+      1015.5484523748282
+    ],
+    [
+      "2026-11-09T12:55:00+00:00",
+      1019.5504523748286
+    ],
+    [
+      "2026-11-09T13:00:00+00:00",
+      1021.078452374828
+    ],
+    [
+      "2026-11-09T13:05:00+00:00",
+      1017.2684523748285
+    ],
+    [
+      "2026-11-09T13:10:00+00:00",
+      1017.3984523748286
+    ],
+    [
+      "2026-11-09T13:15:00+00:00",
+      1025.3589523748285
+    ],
+    [
+      "2026-11-09T13:20:00+00:00",
+      1025.2889523748286
+    ],
+    [
+      "2026-11-09T13:25:00+00:00",
+      1021.8818026582089
+    ],
+    [
+      "2026-11-09T13:30:00+00:00",
+      1022.6788026582094
+    ],
+    [
+      "2026-11-09T13:35:00+00:00",
+      1021.3698026582092
+    ],
+    [
+      "2026-11-09T13:40:00+00:00",
+      1019.7926836231637
+    ],
+    [
+      "2026-11-09T13:45:00+00:00",
+      1019.7926836231637
+    ],
+    [
+      "2026-11-09T13:50:00+00:00",
+      1019.7926836231637
+    ],
+    [
+      "2026-11-09T13:55:00+00:00",
+      1019.7226836231637
+    ],
+    [
+      "2026-11-09T14:00:00+00:00",
+      1014.2788945239257
+    ],
+    [
+      "2026-11-09T14:05:00+00:00",
+      1014.2788945239257
+    ],
+    [
+      "2026-11-09T14:10:00+00:00",
+      1014.2788945239257
+    ],
+    [
+      "2026-11-09T14:15:00+00:00",
+      1014.2788945239257
+    ],
+    [
+      "2026-11-09T14:20:00+00:00",
+      1014.2088945239257
+    ],
+    [
+      "2026-11-09T14:25:00+00:00",
+      1012.6217399447769
+    ],
+    [
+      "2026-11-09T14:30:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T14:35:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T14:40:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T14:45:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T14:50:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T14:55:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:00:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:05:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:10:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:15:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:20:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:25:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:30:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:35:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:40:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:45:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:50:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T15:55:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T16:00:00+00:00",
+      1009.0096103513011
+    ],
+    [
+      "2026-11-09T16:05:00+00:00",
+      1008.9396103513011
+    ],
+    [
+      "2026-11-09T16:10:00+00:00",
+      1010.592457964299
+    ],
+    [
+      "2026-11-09T16:15:00+00:00",
+      1007.7894579642991
+    ],
+    [
+      "2026-11-09T16:20:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:25:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:30:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:35:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:40:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:45:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:50:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T16:55:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T17:00:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T17:05:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T17:10:00+00:00",
+      1003.5493223750954
+    ],
+    [
+      "2026-11-09T17:15:00+00:00",
+      1003.4793223750953
+    ],
+    [
+      "2026-11-09T17:20:00+00:00",
+      1003.1911759247873
+    ],
+    [
+      "2026-11-09T17:25:00+00:00",
+      1003.301175924787
+    ],
+    [
+      "2026-11-09T17:30:00+00:00",
+      1002.9511759247866
+    ],
+    [
+      "2026-11-09T17:35:00+00:00",
+      1004.5531759247874
+    ],
+    [
+      "2026-11-09T17:40:00+00:00",
+      1005.4011759247874
+    ],
+    [
+      "2026-11-09T17:45:00+00:00",
+      1005.4341759247868
+    ],
+    [
+      "2026-11-09T17:50:00+00:00",
+      1006.703175924787
+    ],
+    [
+      "2026-11-09T17:55:00+00:00",
+      1006.694175924787
+    ],
+    [
+      "2026-11-09T18:00:00+00:00",
+      1005.5711759247874
+    ],
+    [
+      "2026-11-09T18:05:00+00:00",
+      1003.7641759247867
+    ],
+    [
+      "2026-11-09T18:10:00+00:00",
+      1004.7841759247872
+    ],
+    [
+      "2026-11-09T18:15:00+00:00",
+      1007.4241759247866
+    ],
+    [
+      "2026-11-09T18:20:00+00:00",
+      1005.3571759247866
+    ],
+    [
+      "2026-11-09T18:25:00+00:00",
+      1002.4201759247867
+    ],
+    [
+      "2026-11-09T18:30:00+00:00",
+      1000.9141759247873
+    ],
+    [
+      "2026-11-09T18:35:00+00:00",
+      1002.6141759247871
+    ],
+    [
+      "2026-11-09T18:40:00+00:00",
+      1004.3641759247871
+    ],
+    [
+      "2026-11-09T18:45:00+00:00",
+      1003.3211759247874
+    ],
+    [
+      "2026-11-09T18:50:00+00:00",
+      1002.0341759247872
+    ],
+    [
+      "2026-11-09T18:55:00+00:00",
+      1004.4481759247869
+    ],
+    [
+      "2026-11-09T19:00:00+00:00",
+      1005.2211759247871
+    ],
+    [
+      "2026-11-09T19:05:00+00:00",
+      1006.2041759247873
+    ],
+    [
+      "2026-11-09T19:10:00+00:00",
+      1005.8311759247867
+    ],
+    [
+      "2026-11-09T19:15:00+00:00",
+      1004.0311759247866
+    ],
+    [
+      "2026-11-09T19:20:00+00:00",
+      1002.5341759247872
+    ],
+    [
+      "2026-11-09T19:25:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:30:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:35:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:40:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:45:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:50:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T19:55:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T20:00:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T20:05:00+00:00",
+      998.1150573193073
+    ],
+    [
+      "2026-11-09T20:10:00+00:00",
+      998.0450573193073
+    ],
+    [
+      "2026-11-09T20:15:00+00:00",
+      999.8779179635847
+    ],
+    [
+      "2026-11-09T20:20:00+00:00",
+      1006.4169179635844
+    ],
+    [
+      "2026-11-09T20:25:00+00:00",
+      1003.4579179635846
+    ],
+    [
+      "2026-11-09T20:30:00+00:00",
+      1003.6379179635849
+    ],
+    [
+      "2026-11-09T20:35:00+00:00",
+      1000.6279179635847
+    ],
+    [
+      "2026-11-09T20:40:00+00:00",
+      996.3789179635849
+    ],
+    [
+      "2026-11-09T20:45:00+00:00",
+      999.6529179635843
+    ],
+    [
+      "2026-11-09T20:50:00+00:00",
+      1000.5779179635845
+    ],
+    [
+      "2026-11-09T20:55:00+00:00",
+      1000.437917963585
+    ],
+    [
+      "2026-11-09T21:00:00+00:00",
+      998.0119179635847
+    ],
+    [
+      "2026-11-09T21:05:00+00:00",
+      998.5769179635843
+    ],
+    [
+      "2026-11-09T21:10:00+00:00",
+      996.0589179635842
+    ],
+    [
+      "2026-11-09T21:15:00+00:00",
+      997.1449179635845
+    ],
+    [
+      "2026-11-09T21:20:00+00:00",
+      998.1269179635844
+    ],
+    [
+      "2026-11-09T21:25:00+00:00",
+      1003.6149179635847
+    ],
+    [
+      "2026-11-09T21:30:00+00:00",
+      999.1849179635844
+    ],
+    [
+      "2026-11-09T21:35:00+00:00",
+      995.8979179635842
+    ],
+    [
+      "2026-11-09T21:40:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T21:45:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T21:50:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T21:55:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:00:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:05:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:10:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:15:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:20:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:25:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:30:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:35:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:40:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:45:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:50:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-09T23:55:00+00:00",
+      992.7803020377545
+    ],
+    [
+      "2026-11-10T00:00:00+00:00",
+      992.7803020377545
+    ]
+  ],
+  "daily_pnl": {
+    "2026-11-02": -2.7543237782628953,
+    "2026-11-03": 7.624442313642846,
+    "2026-11-04": -17.729463640745486,
+    "2026-11-05": 55.24846845553503,
+    "2026-11-06": -26.114193893051613,
+    "2026-11-09": -23.494627419361787
+  },
+  "strategy_name": "EMA9_20_CHOP_Scalp_Gold_M5",
+  "strategy_config": {
+    "strategy_type": "ema9_20_chop",
+    "symbol": "XAUUSD",
+    "timeframe": "M5",
+    "risk_per_trade_pct": 0.5,
+    "name": "EMA9_20_CHOP_Scalp_Gold_M5",
+    "ema9_len": 9,
+    "ema20_len": 20,
+    "chop_len": 14,
+    "chop_exhausted": 38.2,
+    "chop_green_max": 52.0,
+    "chop_chop_min": 55.0,
+    "chop_green_min": 38.5,
+    "chop_prev_high_min": 55.0,
+    "chop_sharply_down_threshold": -1.5,
+    "sl_buffer_ema20": 1.5,
+    "risk_reward": 2.0,
+    "fixed_lot": 0.01,
+    "max_pullback_candles": 3,
+    "min_body_ratio_pullback": 0.5,
+    "min_body_ratio_breakout": 1.5,
+    "stretch_threshold": 5.0,
+    "clean_space_min": 0.3,
+    "daily_loss_limit": 8,
+    "max_sl_distance": 5.0,
+    "hf_scalp": true,
+    "hf_entry_style": "m15_combo",
+    "use_m15_confirm": true,
+    "m15_confirm_mode": "trend",
+    "m15_confirm_chop_max": 55.0,
+    "m15_ema9_len": 9,
+    "m15_ema20_len": 20,
+    "m15_chop_len": 14,
+    "m15_min_trend_sep": 0.0,
+    "max_trades_per_day": 15,
+    "min_candles_between_trades": 0,
+    "min_separation": 0.0,
+    "chop_max_for_entry": 100.0,
+    "adaptive_rr": true,
+    "rr_normal": 2.0,
+    "rr_trending": 3.0,
+    "trend_sep_threshold": 1.0,
+    "use_chop_exit": false,
+    "use_ema20_exit": false,
+    "min_atr": 0.2,
+    "atr_stop_mult": 0.5,
+    "pullback_lookback": 3,
+    "use_htf_filter": false,
+    "hf_session_start": 10,
+    "hf_session_end": 21,
+    "hf_min_body_ratio": 0.0,
+    "hf_max_body_ratio": 1.0,
+    "hf_min_close_pos": 0.0,
+    "hf_max_close_pos": 1.0,
+    "hf_min_ret3": 0.0,
+    "hf_min_ret12": 0.0,
+    "hf_max_atr": 1000000000.0,
+    "hf_min_dist_ema9": 1.616,
+    "hf_max_dist_ema50": 1000000000.0,
+    "hf_side_filter": "both",
+    "hf_use_atr_stop": false
+  },
+  "execution_config": {},
+  "risk_config": {
+    "risk_per_trade_pct": 0.5,
+    "daily_loss_limit_pct": 2.0,
+    "max_positions": 3,
+    "max_open_risk_pct": 5.0,
+    "max_consecutive_losses": 5,
+    "max_drawdown_pct": 20.0,
+    "max_lot_size": 10.0,
+    "min_lot_size": 0.01,
+    "lot_step": 0.01,
+    "trading_sessions": [
+      "London",
+      "NewYork",
+      "Overlap"
+    ],
+    "news_filter_enabled": false,
+    "news_impact_threshold": "high"
+  }
+}
